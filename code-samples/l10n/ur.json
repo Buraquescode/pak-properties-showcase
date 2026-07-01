@@ -1,0 +1,618 @@
+{
+  "app": {
+    "name": "پراپرٹی پی کے",
+    "tagline": "پاکستان کی پراپرٹی مارکیٹ"
+  },
+
+  "lang": {
+    "urdu": "اردو",
+    "english": "EN",
+    "toggle_label": "اردو | EN"
+  },
+
+  "splash": {
+    "loading": "لوڈ ہو رہا ہے...",
+    "welcome": "پراپرٹی پی کے میں خوش آمدید"
+  },
+
+  "auth": {
+    "login": {
+      "title": "لاگ ان",
+      "subtitle": "خوش آمدید!",
+      "email": "ای میل ایڈریس",
+      "email_hint": "اپنی ای میل درج کریں",
+      "password": "پاس ورڈ",
+      "password_hint": "اپنا پاس ورڈ درج کریں",
+      "forgot_password": "پاس ورڈ بھول گئے؟",
+      "login_btn": "لاگ ان کریں",
+      "no_account": "اکاؤنٹ نہیں ہے؟",
+      "register_link": "رجسٹر کریں",
+      "or_divider": "یا",
+      "google_login": "گوگل سے جاری رکھیں"
+    },
+    "register": {
+      "title": "اکاؤنٹ بنائیں",
+      "subtitle": "آج ہی پراپرٹی پی کے میں شامل ہوں",
+      "full_name": "پورا نام",
+      "full_name_hint": "اپنا پورا نام درج کریں",
+      "cnic": "شناختی کارڈ نمبر",
+      "cnic_hint": "مثلاً 42101-1234567-1",
+      "phone": "فون نمبر",
+      "phone_hint": "مثلاً 03001234567",
+      "whatsapp": "واٹس ایپ نمبر",
+      "whatsapp_hint": "فون جیسا یا مختلف",
+      "email": "ای میل ایڈریس",
+      "email_hint": "اپنی ای میل درج کریں",
+      "password": "پاس ورڈ",
+      "password_hint": "کم از کم 8 حروف",
+      "confirm_password": "پاس ورڈ کی تصدیق",
+      "confirm_password_hint": "پاس ورڈ دوبارہ درج کریں",
+      "role": "میں چاہتا ہوں",
+      "role_buyer": "پراپرٹی خریدنا / کرایہ لینا",
+      "role_seller": "پراپرٹی بیچنا / فہرست کرنا",
+      "role_both": "دونوں",
+      "register_btn": "اکاؤنٹ بنائیں",
+      "have_account": "پہلے سے اکاؤنٹ ہے؟",
+      "login_link": "لاگ ان کریں",
+      "cnic_limit": "ایک شناختی کارڈ پر زیادہ سے زیادہ 3 اکاؤنٹ بنا سکتے ہیں",
+      "terms": "رجسٹر کر کے آپ ہماری شرائط و ضوابط سے متفق ہیں"
+    },
+    "otp": {
+      "title": "ای میل تصدیق",
+      "subtitle": "ہم نے تصدیقی لنک بھیجا ہے",
+      "resend": "دوبارہ بھیجیں",
+      "resend_in": "{seconds} سیکنڈ میں دوبارہ بھیجیں",
+      "open_email": "ای میل ایپ کھولیں",
+      "verified_btn": "میں نے تصدیق کر لی",
+      "check_spam": "اگر نہ ملے تو اسپام فولڈر چیک کریں"
+    },
+    "forgot_password": {
+      "title": "پاس ورڈ بھول گئے",
+      "subtitle": "پاس ورڈ ری سیٹ کے لیے ای میل درج کریں",
+      "email_hint": "رجسٹرڈ ای میل درج کریں",
+      "send_btn": "ری سیٹ لنک بھیجیں",
+      "back_to_login": "لاگ ان پر واپس جائیں",
+      "sent_message": "پاس ورڈ ری سیٹ ای میل بھیج دی گئی! اپنا ان باکس چیک کریں۔"
+    }
+  },
+
+  "home": {
+    "title": "پراپرٹی پی کے",
+    "search_hint": "شہر، علاقہ، پراپرٹی تلاش کریں...",
+    "featured": "نمایاں پراپرٹیاں",
+    "recent": "حالیہ اشتہارات",
+    "boosted": "اشتہار",
+    "see_all": "سب دیکھیں",
+    "no_results": "کوئی پراپرٹی نہیں ملی",
+    "loading": "پراپرٹیاں لوڈ ہو رہی ہیں...",
+    "tabs": {
+      "all": "سب",
+      "for_rent": "کرایہ پر",
+      "for_contract": "کنٹریکٹ پر",
+      "for_sale": "فروخت"
+    },
+    "categories": {
+      "residential": "رہائشی",
+      "commercial": "کمرشل",
+      "industrial": "صنعتی",
+      "plots_land": "پلاٹ / زمین",
+      "mixed_use": "ملٹی پرپز / دیگر"
+    }
+  },
+
+  "search": {
+    "title": "پراپرٹی تلاش کریں",
+    "hint": "شہر، علاقہ، پراپرٹی کی قسم...",
+    "recent_searches": "حالیہ تلاشیں",
+    "clear_history": "تاریخ صاف کریں",
+    "no_results": "کوئی نتیجہ نہیں ملا",
+    "results_count": "{count} پراپرٹیاں ملیں",
+    "suggestions": "تجاویز"
+  },
+
+  "filter": {
+    "title": "فلٹر کریں",
+    "apply": "فلٹر لگائیں",
+    "reset": "ری سیٹ کریں",
+    "listing_purpose": "اشتہار کا مقصد",
+    "property_category": "پراپرٹی کی قسم",
+    "property_type": "پراپرٹی کی تفصیل",
+    "city": "شہر",
+    "area": "علاقہ",
+    "price_range": "قیمت کی حد",
+    "min_price": "کم از کم قیمت",
+    "max_price": "زیادہ سے زیادہ قیمت",
+    "size_range": "سائز کی حد",
+    "min_size": "کم از کم سائز",
+    "max_size": "زیادہ سے زیادہ سائز",
+    "size_unit": "سائز کی اکائی",
+    "bedrooms": "کمرے",
+    "bathrooms": "باتھ روم",
+    "any": "کوئی بھی",
+    "verified_only": "صرف تصدیق شدہ بیچنے والے",
+    "sort_by": "ترتیب",
+    "sort_newest": "نئے پہلے",
+    "sort_price_low": "قیمت: کم سے زیادہ",
+    "sort_price_high": "قیمت: زیادہ سے کم",
+    "sort_popular": "مقبول ترین"
+  },
+
+  "listing_purpose": {
+    "for_rent": "کرایہ پر دستیاب",
+    "for_contract": "کنٹریکٹ پر دستیاب",
+    "for_permanent_sale": "مستقل فروخت کے لیے",
+    "label": "اشتہار کا مقصد",
+    "select_hint": "مقصد منتخب کریں"
+  },
+
+  "property_types": {
+    "category": {
+      "residential": "رہائشی",
+      "commercial": "کمرشل",
+      "industrial": "صنعتی",
+      "plots_and_land": "پلاٹ / زمین",
+      "mixed_use_other": "ملٹی پرپز / دیگر"
+    },
+    "sub_type": {
+      "house": "مکان",
+      "apartment_flat": "اپارٹمنٹ / فلیٹ",
+      "upper_portion": "اوپری حصہ",
+      "lower_portion": "نچلا حصہ",
+      "room": "کمرہ",
+      "penthouse": "پینٹ ہاؤس",
+      "studio_apartment": "اسٹوڈیو اپارٹمنٹ",
+      "duplex": "ڈوپلیکس",
+      "farmhouse": "فارم ہاؤس",
+      "townhouse": "ٹاؤن ہاؤس",
+      "villa": "ولا",
+      "hostel_guest_house": "ہوسٹل / گیسٹ ہاؤس",
+      "office": "دفتر",
+      "shop": "دکان",
+      "showroom": "شو روم",
+      "warehouse_godown": "گودام",
+      "plaza_building": "پلازہ / عمارت",
+      "shopping_mall": "شاپنگ مال",
+      "hotel_motel": "ہوٹل / موٹل",
+      "restaurant_cafe": "ریستوران / کیفے",
+      "marriage_hall": "شادی ہال",
+      "gym_fitness": "جم / فٹنس سینٹر",
+      "petrol_pump": "پٹرول پمپ",
+      "hospital_clinic": "ہسپتال / کلینک",
+      "factory": "فیکٹری",
+      "warehouse_storage": "گودام / اسٹوریج یونٹ",
+      "industrial_plot": "صنعتی پلاٹ",
+      "cold_storage": "کولڈ اسٹوریج",
+      "workshop": "ورک شاپ",
+      "residential_plot": "رہائشی پلاٹ",
+      "commercial_plot": "کمرشل پلاٹ",
+      "industrial_plot_land": "صنعتی زمین",
+      "agricultural_land": "زرعی زمین",
+      "orchard_garden": "باغ / باغیچہ",
+      "poultry_fish_farm": "پولٹری / مچھلی فارم",
+      "mixed_use_building": "ملٹی پرپز عمارت",
+      "basement": "بیسمنٹ",
+      "parking_space": "پارکنگ",
+      "building_floor": "عمارت کی منزل"
+    }
+  },
+
+  "property": {
+    "add": {
+      "title": "پراپرٹی شامل کریں",
+      "step1": "پراپرٹی کی قسم",
+      "step2": "تفصیلات",
+      "step3": "قیمت اور مقصد",
+      "step4": "تصاویر",
+      "step5": "مقام",
+      "next": "اگلا",
+      "back": "پیچھے",
+      "submit": "اشتہار جمع کریں",
+      "saving": "محفوظ ہو رہا ہے..."
+    },
+    "edit": {
+      "title": "اشتہار ترمیم کریں",
+      "save": "تبدیلیاں محفوظ کریں",
+      "delete": "اشتہار حذف کریں",
+      "delete_confirm": "کیا آپ واقعی یہ اشتہار حذف کرنا چاہتے ہیں؟",
+      "delete_yes": "ہاں، حذف کریں",
+      "delete_no": "منسوخ کریں"
+    },
+    "fields": {
+      "title": "پراپرٹی کا عنوان",
+      "title_hint": "مثلاً گلبرگ میں 3 کمروں کا مکان",
+      "description": "تفصیل",
+      "description_hint": "اپنی پراپرٹی کی مکمل تفصیل لکھیں...",
+      "city": "شہر",
+      "city_hint": "شہر منتخب کریں",
+      "area": "علاقہ / محلہ",
+      "area_hint": "مثلاً گلبرگ، ڈی ایچ اے فیز 5",
+      "address": "مکمل پتہ",
+      "address_hint": "گلی، بلاک، مکان نمبر",
+      "size": "سائز",
+      "size_hint": "سائز درج کریں",
+      "size_unit": "اکائی",
+      "bedrooms": "کمرے",
+      "bathrooms": "باتھ روم",
+      "features": "سہولیات",
+      "feature_hint": "مثلاً پارکنگ، جنریٹر، گیس",
+      "add_feature": "سہولت شامل کریں",
+      "images": "پراپرٹی کی تصاویر",
+      "add_images": "تصاویر شامل کریں (زیادہ سے زیادہ 10)",
+      "image_tip": "پہلی تصویر کور امیج ہوگی",
+      "location_pin": "نقشے پر مقام لگائیں",
+      "location_optional": "(اختیاری)"
+    },
+    "for_rent": {
+      "section_title": "کرایہ کی تفصیلات",
+      "monthly_rent": "ماہانہ کرایہ",
+      "monthly_rent_hint": "رقم روپوں میں",
+      "security_deposit": "سیکیورٹی ڈپازٹ",
+      "security_deposit_hint": "رقم روپوں میں (اختیاری)",
+      "min_rental_period": "کم از کم مدت",
+      "period_monthly": "ماہانہ",
+      "period_6months": "6 ماہ",
+      "period_1year": "1 سال",
+      "period_2years": "2 سال",
+      "utilities_included": "بجلی / گیس شامل ہے؟",
+      "utilities_yes": "ہاں (بجلی اور گیس شامل ہے)",
+      "utilities_no": "نہیں (کرایہ دار الگ ادا کرے گا)"
+    },
+    "for_contract": {
+      "section_title": "کنٹریکٹ کی تفصیلات",
+      "contract_price": "کنٹریکٹ قیمت (کل رقم)",
+      "contract_price_hint": "کل رقم روپوں میں",
+      "contract_duration": "کنٹریکٹ کی مدت",
+      "duration_1year": "1 سال",
+      "duration_2years": "2 سال",
+      "duration_3years": "3 سال",
+      "duration_5years": "5 سال",
+      "duration_10years": "10 سال",
+      "duration_99years": "99 سال (طویل مدتی)",
+      "monthly_installment": "ماہانہ قسط",
+      "monthly_installment_hint": "رقم روپوں میں (اگر لاگو ہو)",
+      "advance_payment": "پیشگی رقم",
+      "advance_payment_hint": "رقم روپوں میں (اختیاری)",
+      "contract_renewable": "کنٹریکٹ قابل تجدید ہے؟",
+      "renewable_yes": "ہاں",
+      "renewable_no": "نہیں"
+    },
+    "for_sale": {
+      "section_title": "فروخت کی تفصیلات",
+      "sale_price": "فروخت قیمت",
+      "sale_price_hint": "کل قیمت روپوں میں",
+      "price_negotiable": "قیمت قابل مذاکرہ؟",
+      "negotiable_yes": "ہاں",
+      "negotiable_no": "مقررہ قیمت",
+      "possession_time": "قبضے کا وقت",
+      "possession_immediate": "فوری",
+      "possession_3months": "3 ماہ کے اندر",
+      "possession_on_completion": "تکمیل پر",
+      "registry_included": "رجسٹری / منتقلی شامل ہے؟",
+      "registry_yes": "ہاں (رجسٹری قیمت میں شامل ہے)",
+      "registry_no": "نہیں (اضافی اخراجات لاگو ہوں گے)"
+    },
+    "detail": {
+      "contact_seller": "بیچنے والے سے رابطہ کریں",
+      "whatsapp": "واٹس ایپ",
+      "call": "کال کریں",
+      "share": "شیئر کریں",
+      "save": "محفوظ کریں",
+      "saved": "محفوظ ہے",
+      "report": "اشتہار کی شکایت کریں",
+      "views": "{count} مرتبہ دیکھا",
+      "posted_on": "تاریخ: {date}",
+      "seller_info": "بیچنے والے کی معلومات",
+      "verified_seller": "تصدیق شدہ بیچنے والا",
+      "member_since": "رکن بنے: {date}",
+      "total_listings": "{count} اشتہارات",
+      "avg_rating": "اوسط ریٹنگ",
+      "view_profile": "پروفائل دیکھیں",
+      "similar": "ملتی جلتی پراپرٹیاں",
+      "description": "تفصیل",
+      "details": "پراپرٹی کی تفصیلات",
+      "location": "مقام",
+      "features": "سہولیات",
+      "mark_rented": "کرایہ پر دے دیا",
+      "mark_sold": "فروخت ہوگئی",
+      "mark_active": "فعال کریں",
+      "boost": "اشتہار کو فروغ دیں"
+    },
+    "status": {
+      "active": "فعال",
+      "sold": "فروخت ہوگئی",
+      "rented": "کرایہ پر دے دیا",
+      "inactive": "غیر فعال",
+      "boosted": "فروغ یافتہ"
+    },
+    "my_listings": {
+      "title": "میرے اشتہارات",
+      "empty": "ابھی تک کوئی اشتہار نہیں",
+      "add_first": "پہلی پراپرٹی شامل کریں",
+      "filter_all": "سب",
+      "filter_active": "فعال",
+      "filter_sold": "فروخت / کرایہ",
+      "filter_boosted": "فروغ یافتہ"
+    }
+  },
+
+  "video": {
+    "feed": {
+      "title": "پراپرٹی ویڈیوز",
+      "empty": "ابھی تک کوئی ویڈیو نہیں",
+      "loading": "ویڈیوز لوڈ ہو رہی ہیں..."
+    },
+    "upload": {
+      "title": "ویڈیو اپلوڈ کریں",
+      "select_video": "ویڈیو منتخب کریں",
+      "select_property": "پراپرٹی منتخب کریں",
+      "select_property_hint": "یہ ویڈیو کس پراپرٹی کی ہے؟",
+      "video_title": "ویڈیو کا عنوان",
+      "video_title_hint": "مثلاً 3 کمروں کے مکان کا مکمل جائزہ",
+      "description": "تفصیل (اختیاری)",
+      "max_duration": "زیادہ سے زیادہ ویڈیو: 3 منٹ",
+      "upload_btn": "ویڈیو اپلوڈ کریں",
+      "uploading": "اپلوڈ ہو رہی ہے...",
+      "success": "ویڈیو کامیابی سے اپلوڈ ہو گئی!"
+    },
+    "player": {
+      "views": "{count} مرتبہ دیکھا",
+      "likes": "{count} پسند",
+      "like": "پسند کریں",
+      "share": "شیئر کریں",
+      "view_property": "پراپرٹی دیکھیں"
+    }
+  },
+
+  "profile": {
+    "title": "میرا پروفائل",
+    "edit": {
+      "title": "پروفائل ترمیم کریں",
+      "full_name": "پورا نام",
+      "phone": "فون نمبر",
+      "whatsapp": "واٹس ایپ نمبر",
+      "bio": "میرے بارے میں",
+      "bio_hint": "اپنے بارے میں کچھ لکھیں...",
+      "interests": "پراپرٹی میں دلچسپی",
+      "profile_picture": "پروفائل تصویر",
+      "change_photo": "تصویر تبدیل کریں",
+      "save": "پروفائل محفوظ کریں"
+    },
+    "public": {
+      "listings": "اشتہارات",
+      "videos": "ویڈیوز",
+      "reviews": "تجربات",
+      "verified": "تصدیق شدہ بیچنے والا",
+      "not_verified": "تصدیق نہیں ہوئی",
+      "contact": "رابطہ کریں",
+      "whatsapp": "واٹس ایپ"
+    },
+    "settings": {
+      "title": "ترتیبات",
+      "language": "زبان",
+      "notifications": "اطلاعات",
+      "account": "اکاؤنٹ",
+      "logout": "لاگ آؤٹ",
+      "logout_confirm": "کیا آپ واقعی لاگ آؤٹ کرنا چاہتے ہیں؟",
+      "delete_account": "اکاؤنٹ حذف کریں",
+      "privacy": "رازداری کی پالیسی",
+      "terms": "شرائط و ضوابط",
+      "about": "پراپرٹی پی کے کے بارے میں",
+      "version": "ورژن {version}"
+    },
+    "interests": {
+      "residential": "رہائشی",
+      "commercial": "کمرشل",
+      "plots": "پلاٹ / زمین",
+      "rent": "کرایہ",
+      "buy": "خریداری",
+      "invest": "سرمایہ کاری"
+    }
+  },
+
+  "boost": {
+    "title": "اشتہار کو فروغ دیں",
+    "subtitle": "اپنی پراپرٹی کو زیادہ لوگوں تک پہنچائیں",
+    "plans": {
+      "title": "پلان منتخب کریں",
+      "7days": "7 دن",
+      "14days": "14 دن",
+      "30days": "30 دن",
+      "price_7": "₨ 900",
+      "price_14": "₨ 1,500",
+      "price_30": "₨ 2,200",
+      "popular": "سب سے مقبول",
+      "best_value": "بہترین قیمت"
+    },
+    "payment": {
+      "title": "ادائیگی کی ہدایات",
+      "method": "بینک ٹرانسفر / ایزی پیسہ / جاز کیش",
+      "instructions": "درج ذیل اکاؤنٹ پر رقم ٹرانسفر کریں:",
+      "account_name": "اکاؤنٹ نام: پراپرٹی پی کے",
+      "account_number": "اکاؤنٹ: 0312-1234567",
+      "bank_name": "ایزی پیسہ / جاز کیش",
+      "step1": "1۔ اوپر دیے گئے نمبر پر رقم بھیجیں",
+      "step2": "2۔ نیچے اپنا ٹرانزیکشن آئی ڈی درج کریں",
+      "step3": "3۔ ہماری ٹیم 24 گھنٹوں میں تصدیق کر کے بوسٹ فعال کرے گی",
+      "transaction_id": "ٹرانزیکشن آئی ڈی",
+      "transaction_hint": "ٹرانزیکشن / ریفرنس نمبر درج کریں",
+      "submit": "تصدیق کے لیے جمع کریں",
+      "submitted": "جمع کر دیا! 24 گھنٹوں میں تصدیق ہوگی۔",
+      "pending": "تصدیق کا انتظار",
+      "confirmed": "بوسٹ فعال ہے",
+      "rejected": "ادائیگی مسترد — سپورٹ سے رابطہ کریں"
+    },
+    "history": {
+      "title": "بوسٹ کی تاریخ",
+      "empty": "ابھی تک کوئی بوسٹ نہیں",
+      "active": "فعال",
+      "expired": "ختم",
+      "pending": "انتظار",
+      "expires_on": "ختم: {date}",
+      "started_on": "شروع: {date}"
+    }
+  },
+
+  "ratings": {
+    "title": "تجربات",
+    "rate_seller": "بیچنے والے کو ریٹ کریں",
+    "your_rating": "آپ کی ریٹنگ",
+    "write_review": "تجربہ لکھیں",
+    "review_hint": "اس بیچنے والے کے ساتھ اپنا تجربہ شیئر کریں...",
+    "submit": "تجربہ جمع کریں",
+    "no_reviews": "ابھی تک کوئی تجربہ نہیں",
+    "verified_deal": "تصدیق شدہ معاملہ",
+    "deal_type": "معاملے کی قسم",
+    "helpful": "مددگار",
+    "rating_labels": {
+      "1": "بہت خراب",
+      "2": "خراب",
+      "3": "ٹھیک ہے",
+      "4": "اچھا",
+      "5": "بہترین"
+    }
+  },
+
+  "admin": {
+    "dashboard": {
+      "title": "ایڈمن ڈیش بورڈ",
+      "total_users": "کل صارفین",
+      "total_listings": "کل اشتہارات",
+      "pending_verifications": "زیر التواء تصدیقات",
+      "pending_boosts": "زیر التواء بوسٹ ادائیگیاں",
+      "active_boosts": "فعال بوسٹس",
+      "reported_listings": "شکایت شدہ اشتہارات"
+    },
+    "verify_user": {
+      "title": "صارف کی تصدیق",
+      "cnic": "شناختی کارڈ نمبر",
+      "name": "پورا نام",
+      "phone": "فون نمبر",
+      "email": "ای میل",
+      "joined": "شامل ہوئے",
+      "listings": "کل اشتہارات",
+      "approve": "تصدیق منظور کریں",
+      "reject": "مسترد کریں",
+      "already_verified": "پہلے سے تصدیق شدہ",
+      "confirm_approve": "کیا اس صارف کو تصدیق شدہ بیچنے والا منظور کریں؟",
+      "confirm_reject": "کیا اس صارف کی تصدیق مسترد کریں؟"
+    },
+    "boost_approval": {
+      "title": "بوسٹ ادائیگی کی منظوری",
+      "property": "پراپرٹی",
+      "seller": "بیچنے والا",
+      "plan": "پلان",
+      "amount": "رقم",
+      "transaction_id": "ٹرانزیکشن آئی ڈی",
+      "submitted_on": "جمع کرایا",
+      "confirm": "ادائیگی منظور کریں",
+      "reject": "مسترد کریں",
+      "confirm_msg": "{days} دنوں کے لیے بوسٹ کی ادائیگی منظور کریں؟",
+      "reject_msg": "یہ بوسٹ ادائیگی مسترد کریں؟"
+    }
+  },
+
+  "common": {
+    "ok": "ٹھیک ہے",
+    "cancel": "منسوخ",
+    "save": "محفوظ کریں",
+    "delete": "حذف کریں",
+    "edit": "ترمیم",
+    "close": "بند کریں",
+    "back": "پیچھے",
+    "next": "اگلا",
+    "done": "مکمل",
+    "yes": "ہاں",
+    "no": "نہیں",
+    "loading": "لوڈ ہو رہا ہے...",
+    "retry": "دوبارہ کوشش کریں",
+    "refresh": "تازہ کریں",
+    "share": "شیئر کریں",
+    "copy": "نقل کریں",
+    "copied": "نقل ہوگیا!",
+    "search": "تلاش کریں",
+    "filter": "فلٹر",
+    "sort": "ترتیب",
+    "apply": "لگائیں",
+    "reset": "ری سیٹ",
+    "select": "منتخب کریں",
+    "optional": "اختیاری",
+    "required": "ضروری",
+    "pkr": "روپے",
+    "per_month": "/ ماہ",
+    "per_year": "/ سال",
+    "years": "سال",
+    "months": "ماہ",
+    "days": "دن",
+    "sqft": "مربع فٹ",
+    "marla": "مرلہ",
+    "kanal": "کنال",
+    "acre": "ایکڑ",
+    "hectare": "ہیکٹر",
+    "bed": "کمرہ",
+    "bath": "باتھ روم",
+    "beds": "کمرے",
+    "baths": "باتھ روم",
+    "unknown": "نامعلوم",
+    "na": "لاگو نہیں"
+  },
+
+  "nav": {
+    "home": "ہوم",
+    "search": "تلاش",
+    "videos": "ویڈیوز",
+    "profile": "پروفائل",
+    "add": "شامل کریں"
+  },
+
+  "validation": {
+    "required": "یہ خانہ ضروری ہے",
+    "invalid_email": "درست ای میل ایڈریس درج کریں",
+    "invalid_cnic": "درست شناختی کارڈ درج کریں (مثلاً 42101-1234567-1)",
+    "invalid_phone": "پاکستانی فون نمبر درج کریں",
+    "password_min": "پاس ورڈ کم از کم 8 حروف کا ہونا چاہیے",
+    "password_match": "پاس ورڈ ملتا نہیں",
+    "invalid_price": "درست قیمت درج کریں",
+    "price_min": "قیمت صفر سے زیادہ ہونی چاہیے",
+    "title_min": "عنوان کم از کم 5 حروف کا ہونا چاہیے",
+    "description_min": "تفصیل کم از کم 20 حروف کی ہونی چاہیے",
+    "select_images": "کم از کم 1 تصویر شامل کریں",
+    "max_images": "زیادہ سے زیادہ 10 تصاویر",
+    "invalid_size": "درست سائز درج کریں",
+    "select_city": "شہر منتخب کریں",
+    "select_type": "پراپرٹی کی قسم منتخب کریں",
+    "select_purpose": "اشتہار کا مقصد منتخب کریں",
+    "transaction_id_required": "ٹرانزیکشن آئی ڈی ضروری ہے",
+    "review_min": "تجربہ کم از کم 10 حروف کا ہونا چاہیے",
+    "video_too_long": "ویڈیو 3 منٹ سے زیادہ نہیں ہو سکتی",
+    "select_property_for_video": "ویڈیو کے لیے پراپرٹی منتخب کریں"
+  },
+
+  "errors": {
+    "generic": "کچھ غلط ہوگیا۔ دوبارہ کوشش کریں۔",
+    "network": "انٹرنیٹ کنکشن نہیں۔ اپنا کنکشن چیک کریں۔",
+    "auth_failed": "لاگ ان ناکام۔ ای میل اور پاس ورڈ چیک کریں۔",
+    "email_exists": "اس ای میل سے پہلے سے اکاؤنٹ موجود ہے۔",
+    "cnic_limit": "ایک شناختی کارڈ پر زیادہ سے زیادہ 3 اکاؤنٹ۔",
+    "upload_failed": "اپلوڈ ناکام۔ دوبارہ کوشش کریں۔",
+    "permission_denied": "آپ کو یہ کرنے کی اجازت نہیں۔",
+    "not_found": "نہیں ملا۔",
+    "session_expired": "سیشن ختم۔ دوبارہ لاگ ان کریں۔",
+    "report_submitted": "شکایت جمع ہوگئی۔ ہم جائزہ لیں گے۔"
+  },
+
+  "success": {
+    "listing_added": "پراپرٹی کامیابی سے شامل ہوگئی!",
+    "listing_updated": "اشتہار کامیابی سے اپ ڈیٹ ہوگیا!",
+    "listing_deleted": "اشتہار حذف ہوگیا۔",
+    "profile_updated": "پروفائل کامیابی سے اپ ڈیٹ ہوگیا!",
+    "marked_sold": "فروخت ہوگئی کے طور پر نشان زد۔",
+    "marked_rented": "کرایہ پر دے دیا کے طور پر نشان زد۔",
+    "marked_active": "اشتہار اب فعال ہے۔",
+    "boost_submitted": "بوسٹ کی درخواست جمع ہوگئی!",
+    "boost_confirmed": "بوسٹ فعال ہوگیا!",
+    "review_submitted": "تجربہ جمع ہوگیا۔ شکریہ!",
+    "video_uploaded": "ویڈیو کامیابی سے اپلوڈ ہوگئی!",
+    "user_verified": "صارف کامیابی سے تصدیق شدہ!",
+    "payment_confirmed": "ادائیگی تصدیق شدہ اور بوسٹ فعال!"
+  }
+}
